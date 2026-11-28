@@ -37,3 +37,7 @@ Sidebar -> "Upload my file" -> pick any file from `test_datasets/`:
 - core.py     error cleanup, rates, delays, priority queue
 - engine.py   one-call pipeline (used for testing)
 - datagen.py  fake data for the demo
+
+## link of the app 
+https://documentprocessingfailureanalytics-fn7jvjmaahz7gcbkwdjldp.streamlit.app/ 
+--> you can visit link this for visualization 
